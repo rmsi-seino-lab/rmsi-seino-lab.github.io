@@ -399,6 +399,166 @@ section h2 {
   display: block;
 }
 
+/* Page: Activities*/
+.rmsi-activities {
+  margin-bottom: 80px;
+  overflow-wrap: anywhere;
+}
+
+.rmsi-activities > h2 {
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 4px solid var(--navy);
+}
+
+/* 記事一覧 */
+
+.rmsi-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 30px;
+}
+
+.rmsi-item {
+  min-width: 0;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* 記事カード */
+
+.rmsi-activities .rmsi-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+/* 写真と記事情報の横並び */
+
+.rmsi-activities .rmsi-card:has(> img) {
+  display: grid;
+  grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr auto;
+  column-gap: 30px;
+  align-items: start;
+}
+
+/* 代表写真 */
+
+.rmsi-card img {
+  grid-column: 1;
+  grid-row: 1 / 5;
+
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* 記事タイトル */
+
+.rmsi-card h3 {
+  grid-column: 2;
+  grid-row: 1;
+
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.5;
+  color: var(--navy);
+}
+
+/* 活動年月日 */
+
+.rmsi-card time {
+  grid-column: 2;
+  grid-row: 2;
+
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* 記事概要 */
+
+.rmsi-card p {
+  grid-column: 2;
+  grid-row: 3;
+
+  margin: 0;
+  line-height: 1.8;
+}
+
+/* 続きを読むボタン */
+
+.rmsi-card span {
+  grid-column: 2;
+  grid-row: 4;
+  justify-self: end;
+  align-self: end;
+
+  display: inline-block;
+  background: var(--navy);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* マウスオーバー */
+
+.rmsi-card:hover h3 {
+  text-decoration: underline;
+}
+
+.rmsi-card:hover span {
+  background: var(--navy-dark);
+}
+
+.rmsi-card:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 5px;
+}
+
+/* 個別記事ページ */
+
+.rmsi-report {
+  max-width: 850px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.rmsi-report h2 {
+  font-size: 2rem;
+  line-height: 1.5;
+  color: var(--navy);
+}
+
+.rmsi-report time {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.rmsi-report h3 {
+  margin-top: 40px;
+  color: var(--navy);
+}
+
+.rmsi-report img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 30px auto;
+  border-radius: 4px;
+}
+
+.rmsi-report a {
+  color: var(--navy);
+}
+
 /* Footer */
 
 .site-footer {
@@ -475,6 +635,28 @@ section h2 {
 .menu-toggle,
 .hamburger {
   display: none;
+}
+
+/* Under Construction */
+
+.under-construction {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 60px 20px;
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+.under-construction h3 {
+  color: var(--navy);
+  font-size: 2rem;
+  margin: 0 0 20px;
+}
+
+.under-construction p {
+  margin: 8px 0;
+  color: #666;
 }
 
 /* Smartphone */
@@ -639,4 +821,34 @@ section h2 {
     width: 100%;
     height: auto;
   }  
+
+  /* Activities */
+  .rmsi-activities .rmsi-card:has(> img) {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .rmsi-item {
+    padding-bottom: 24px;
+  }
+
+  .rmsi-card img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+  }
+
+  .rmsi-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .rmsi-card span {
+    align-self: flex-end;
+  }
+
+  .rmsi-report h2 {
+    font-size: 1.5rem;
+  }
+
 }
+

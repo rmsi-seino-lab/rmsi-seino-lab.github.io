@@ -7,3 +7,7 @@ collections:
   publications:
     output: false
     #permalink: /publications/:name/
+
+  activities:
+    output: false
+    permalink: /activities/:name/

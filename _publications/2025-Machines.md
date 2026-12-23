@@ -23,8 +23,6 @@ authors:
     affiliation: "2, 3"
   - name: "M. Hayashibe"
     affiliation: 1
-  - name: "B. Jin"
-    affiliation: "2, 4"
   - name: "K. Kosuge"
     affiliation: "2, 3, 4"
 
@@ -34,6 +32,6 @@ affiliations:
   3: "Department of Electrical and Electronic Engineering, The University of Hong Kong, Hong Kong SAR"
   4: "Director of the JC STEM Lab of Robotics forSoft Materials, Department of Electrical and Electronic Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong SAR"
 
-doi: "10.3390/machines131"
+doi: "10.3390/machines13100923"
 url: "https://www.mdpi.com/2075-1702/13/10/923"
 ---

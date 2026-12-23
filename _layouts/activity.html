@@ -1,0 +1,36 @@
+---
+layout: default-ja
+---
+
+<main class="container rmsi-activities">
+
+  <article class="rmsi-report">
+
+    <h2>{{ page.title }}</h2>
+
+    <time>
+      {{ page.activity_date | date: "%Y.%m.%d" }}
+    </time>
+
+    {% if page.writer %}
+      <p class="activity-writer">
+        執筆者：{{ page.writer }}
+      </p>
+    {% endif %}
+
+    {% if page.image %}
+      <img src="{{ page.image | relative_url }}"
+           alt="{{ page.image_alt }}">
+    {% endif %}
+
+    {{ content }}
+
+    <p>
+      <a href="{{ '/activities.html' | relative_url }}">
+        ← Activities一覧へ戻る
+      </a>
+    </p>
+
+  </article>
+
+</main>

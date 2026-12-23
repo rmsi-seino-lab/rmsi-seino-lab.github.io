@@ -1,0 +1,50 @@
+---
+layout: default-ja
+title: Activities
+lang_url: /en/activities.html
+---
+
+<main class="container rmsi-activities">
+
+    <section class="page-title">
+        <h2>Activities</h2>
+    </section>
+
+    {% assign reports = site.activities
+    | sort: "activity_date"
+    | reverse %}
+
+    <div class="rmsi-grid">
+
+    {% for report in reports %}
+
+        <article class="rmsi-item">
+
+        <a class="rmsi-card"
+            href="{{ report.url | relative_url }}">
+
+            {% if report.image %}
+            <img src="{{ report.image | relative_url }}"
+                    alt="{{ report.image_alt }}"
+                    loading="lazy">
+            {% endif %}
+
+            <h3>{{ report.title }}</h3>
+
+            <time>
+            {{ report.activity_date | date: "%Y.%m.%d" }}
+            </time>
+
+            <p>{{ report.summary }}</p>
+
+            <span>続きを読む →</span>
+
+        </a>
+
+        </article>
+
+    {% endfor %}
+
+    </div>
+
+</main>
